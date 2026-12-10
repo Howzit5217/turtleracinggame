@@ -4,8 +4,10 @@
 
 A turtle racing game drawn entirely by turtles. Thirty-two courses, from gentle to
 fiendish, nine cups, twelve turtles to race as (four in every race), thirteen items, and four
-courses under the sea where you swim up and down. Grand Prix, single race, time trial, and rooms of up to
-thirty-two friends, raced for points or as a tournament down to a one-on-one final.
+courses under the sea where you swim up and down. Grand Prix, single race, time trial, rooms of up to
+thirty-two friends (a six-digit code), raced for points or as a tournament down to a one-on-one final (with one
+life each, or two), and Race Anyone: one button finds a race with turtles from anywhere, and your Tide rating rises
+and falls with how you finish against real players (the top 50 are on its screen).
 In a Grand Prix you start each race where you finished the last, against rivals of
 different levels, with turtle items like the Fishing Hook, Fishing Line and Hatchlings.
 Every cup has a trophy of its own, every turtle its own emblem, and a statistics page
@@ -33,12 +35,12 @@ iPad, Share, then Add to Home Screen in Safari.
 | --- | --- |
 | Mouse | Click any button, or your item to use it |
 | Arrows or WASD | Steer and brake (your turtle goes by itself); under water Up and Down swim |
-| Shift | Hold with an arrow to drift, let go for a boost; in the air, with an arrow, a barrel roll |
+| Shift | Hold with an arrow to drift, let go for a boost; in the air, with Left or Right a barrel roll, with Up or Down a front or back flip (land it for a big boost) |
 | Space | Use your item |
 | C | Change the camera |
 | Esc or P | Pause, with every setting |
 | F11, M | Full screen, sound |
-| On a touch screen | Drag left and right to steer (all the way to drift), flick up to use your item (down to throw it back), tap to hop, tap the buttons for the rest |
+| On a touch screen | Drag left and right to steer (all the way to drift), flick up to use your item (down to throw it back), tap to hop (in the air, drag far up or down to flip), tap the buttons for the rest |
 
 This repository holds only the playable build of the game.
 
