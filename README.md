@@ -2,8 +2,8 @@
 
 **Play it: https://turtleracinggame.com/**
 
-A turtle racing game drawn entirely by turtles. Thirty-two courses from one star to
-six, nine cups, twelve turtles to race as (four in every race), thirteen items, and four
+A turtle racing game drawn entirely by turtles. Thirty-two courses, from gentle to
+fiendish, nine cups, twelve turtles to race as (four in every race), thirteen items, and four
 courses under the sea where you swim up and down. Grand Prix, single race, time trial, and rooms of up to
 thirty-two friends, raced for points or as a tournament down to a one-on-one final.
 In a Grand Prix you start each race where you finished the last, against rivals of
