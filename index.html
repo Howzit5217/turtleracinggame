@@ -660,6 +660,7 @@ s.async = true;
 s.crossOrigin = "anonymous";
 s.src = "https:\/\/pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + encodeURIComponent(client);
 if (test) s.setAttribute("data-adbreak-test", "on");
+s.setAttribute("data-tag-for-child-directed-treatment", "1");
 s.setAttribute("data-tag-for-age-treatment", "1");
 document.head.appendChild(s);
 window.adConfig({ preloadAdBreaks: "on", sound: "on" });
