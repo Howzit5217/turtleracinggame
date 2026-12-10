@@ -42,6 +42,8 @@ iPad, Share, then Add to Home Screen in Safari.
 | F11, M | Full screen, sound |
 | On a touch screen | Drag left and right to steer (all the way to drift), flick up to use your item (down to throw it back), tap to hop (in the air, drag far up or down to flip), tap the buttons for the rest |
 
+Privacy: https://turtleracinggame.com/privacy.html (questions go to this repository's Issues page).
+
 This repository holds only the playable build of the game.
 
 The `py` folder is [Pyodide](https://github.com/pyodide/pyodide) 314.0.8, used under the
