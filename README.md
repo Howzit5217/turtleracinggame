@@ -2,9 +2,10 @@
 
 **Play it: https://turtleracinggame.com/**
 
-A turtle racing game drawn entirely by turtles. Thirty-two courses, from gentle to
-fiendish, nine cups, twelve turtles to race as (four in every race), thirteen items, and four
-courses under the sea where you swim up and down. Grand Prix, single race, time trial, rooms of up to
+A turtle racing game drawn entirely by turtles. Forty-eight courses, from gentle to
+fiendish (twelve where the road splits into two or three routes, one of them inside a whale), thirteen cups,
+twelve turtles to race as (four in every race), thirteen items, and four courses under the sea where you swim
+up and down. Grand Prix, single race, time trial, rooms of up to
 thirty-two friends (a six-digit code), raced for points or as a tournament down to a one-on-one final (with one
 life each, or two), and Race Anyone: one button finds a race with turtles from anywhere, and your Tide rating rises
 and falls with how you finish against real players (the top 50 are on its screen).
